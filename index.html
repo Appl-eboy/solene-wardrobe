@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solène — Resort 2027 lookbook</title>
+<meta name="description" content="A runway lookbook: the looks stand in depth and step forward one by one, and each sells as a set. A SmartDuke Studio template.">
+<link rel="icon" href="favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/look1-model.webp">
+<link rel="preload" as="image" href="img/look1-a.webp">
+<link rel="preload" as="image" href="img/look1-b.webp">
+<link rel="preload" as="image" href="img/look1-c.webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <section class="wd" id="wd" tabindex="0" aria-label="The wardrobe" style="--tone:#e9dfd0">
+    <div class="rw-grain" aria-hidden="true"></div>
+    <h2 class="wd-title" aria-label="One wardrobe. Five moods."><span><i>One wardrobe.</i></span><span><i>Five moods.</i></span></h2>
+    <span class="wd-oval" aria-hidden="true"></span>
+    <div class="wd-orbit" id="wd-orbit"></div>
+    <div class="wd-model" id="wd-model" aria-hidden="true"></div>
+    <div class="wd-fly" id="wd-fly" aria-hidden="true"></div>
+    <p class="wd-load" aria-hidden="true"><span>Loading looks</span><b><span id="wd-load">000</span><i>%</i></b></p>
+    <div class="wd-info" id="wd-info"></div>
+    <aside class="wd-wearing" id="wd-wearing" aria-label="Now wearing"></aside>
+  </section>
+
+  <section class="rw" id="runway" style="--tone:#e9dfd0">
+    <div class="rw-grain" aria-hidden="true"></div>
+    <header class="rw-bar">
+      <a class="rw-brand" href="#">Solène</a>
+      <nav class="rw-nav" aria-label="Main">
+        <a href="#">Collection</a>
+        <a href="#" aria-current="page">Lookbook</a>
+        <a href="#">Atelier</a>
+        <a href="#">Journal</a>
+      </nav>
+      <a class="rw-bag" href="#" aria-label="Bag, 0 items">Bag <span>0</span></a>
+    </header>
+    <div class="rw-intro">
+      <p class="rw-season">Resort 2027 · The lookbook</p>
+      <h1 class="rw-title"><span><i>Soft tailoring</i></span><span><i>for long days.</i></span></h1>
+    </div>
+    <div class="rw-numeral" id="rw-numeral" aria-hidden="true"></div>
+    <div class="rw-floor" aria-hidden="true"></div>
+    <div class="rw-pool" aria-hidden="true"></div>
+    <div class="rw-stage" id="rw-stage" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Looks">
+      <div id="rw-figures"></div>
+    </div>
+    <div class="rw-look" id="rw-look"></div>
+    <ul class="rw-pieces" id="rw-pieces" role="list"></ul>
+    <div class="rw-step">
+      <button type="button" aria-label="Previous look" data-step="-1">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+      </button>
+      <div class="rw-ticks" id="rw-ticks" role="tablist" aria-label="Choose a look"></div>
+      <button type="button" aria-label="Next look" data-step="1">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+      </button>
+    </div>
+    <p class="rw-hint" aria-hidden="true"><i></i>Drag to walk the runway</p>
+  </section>
+
+  <section class="rg" id="ring" style="--tone:#e9dfd0">
+    <div class="rw-grain" aria-hidden="true"></div>
+    <div class="rg-floor" aria-hidden="true"><i></i><i></i></div>
+    <div class="rg-head">
+      <p class="rg-eyebrow">Vol. 02 · The edit</p>
+      <h2 class="rg-title"><span><i>Eight ways</i></span><span><i>to wear it.</i></span></h2>
+    </div>
+    <div class="rg-stage" id="rg-stage" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Eight looks in a ring">
+      <div id="rg-figures"></div>
+    </div>
+    <div class="rg-near" id="rg-near"></div>
+    <div class="rg-turn">
+      <button type="button" aria-label="Turn to the previous look" data-turn="-1">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+      </button>
+      <span><i></i>Drag to turn</span>
+      <button type="button" aria-label="Turn to the next look" data-turn="1">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.4"></path></svg>
+      </button>
+    </div>
+    <aside class="rg-panel" id="rg-panel" aria-hidden="true" inert></aside>
+  </section>
+</main>
+
+<div class="rw-toast" role="status" aria-live="polite"></div>
+<noscript>This lookbook needs JavaScript to turn the wardrobe and walk the runway.</noscript>
+<script src="data.js"></script>
+<script src="bag.js"></script>
+<script src="wardrobe.js"></script>
+<script src="runway.js"></script>
+<script src="ring.js"></script>
+</body>
+</html>
